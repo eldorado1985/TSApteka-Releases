@@ -1,8 +1,8 @@
 {
   "Version": "1.0.1",
-  "DownloadUrl": "",
+  "DownloadUrl": "https://github.com/eldorado1985/TSApteka-Releases/releases/download/v1.0.1/TSApteka-1.0.1.zip",
   "ReleaseDate": "06.12.2026",
   "Description": "Первое автоматическое обновление TSApteka.\nИсправление ошибок и улучшение стабильности программы.",
-  "Sha256": "",
+  "Sha256": "sha256:16ec8a9c7761d8232783527d73ee9679d95f5670028c027f921925534d746125",
   "Mandatory": false
 }
